@@ -16,4 +16,4 @@ Archive of decompiled older Roblox Android apps, modified to connect to Skyblox 
 
 (Legend: *● = Working*, *◐ = Half Working*, *○ = Not Started*)
 
- - if your going to use the 2015 APK then please use a OLDER android device.
+ - If your going to use a 2015- APK then please use a OLDER android device.
