@@ -1,0 +1,620 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: h3ADyx++6/Fd+l9jG+sk7zN4pdg=
+
+Name: res/drawable/tix_symbol2x.png
+SHA1-Digest: vv8R0XoUdq7uOOxlh4RqyVC8esY=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: sPMr0cplKy8j6fZnAXIt77Ay8T0=
+
+Name: res/drawable/webview_grid.png
+SHA1-Digest: gDB4BquHWRswFzkKixRfDuNKyM8=
+
+Name: res/drawable/games_down2x.png
+SHA1-Digest: Un9SShux+Xsdc/vPWTs0r2o5ApU=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: GkEfIh/mUAfisefwfV9LRLuukWc=
+
+Name: res/drawable/roblox_logo.png
+SHA1-Digest: rW/6qn+F66MuZCLIaHIeGwJy7H0=
+
+Name: res/raw/roblox_settings
+SHA1-Digest: nKAlP/NnpvNNI6yA2v4yEShm0PY=
+
+Name: res/drawable/robux_symbol2x.png
+SHA1-Digest: sAz1eRHKgomxs+cdu+J1McM2XWE=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: yzeBGfo4eCG8Ca1ecPNsJro8gFQ=
+
+Name: res/drawable-mdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: G7U+BhGfj0UB1IoANEkltKLVFys=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: J/DJOfHFASqV9kgoKslnCSIuf/E=
+
+Name: res/drawable/profile_button2x.xml
+SHA1-Digest: IXcTQxL2QQ3yunxEer0i50mAGrk=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: saKXzRrSnb9HqTwm4uGIRL9MubM=
+
+Name: res/drawable/logout2x.png
+SHA1-Digest: aG+U/lQTVmmVH+RN9LuMvktQMqY=
+
+Name: res/layout/fragment_games_page.xml
+SHA1-Digest: aJ5UfHvm8A4T6Hb/8sDt+iY8gI4=
+
+Name: res/color/shell_text_hint.xml
+SHA1-Digest: ff0gtqkDlOJQetKFlOxyw0/tosc=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: Vqvo4jDuqND3K4nFPvxDLUdbuZM=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: F7z5u26It2uLvaDfTkNrQ+2TPaQ=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: OweUZOMdZsyUeUJIbxmkxJuiDTY=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: e0bT0fADnGAf27QoU748ZasUaXs=
+
+Name: res/drawable/inventory_button2x.xml
+SHA1-Digest: 4kHUM82v2PwepYVQy5X84swOyK8=
+
+Name: res/drawable/sb_games.png
+SHA1-Digest: pGVeaAznzMttUumThIPc+DhR63E=
+
+Name: res/drawable/sign_up_xmark.png
+SHA1-Digest: uFivn3VFbePin6h9ay3yOOo1r94=
+
+Name: lib/armeabi/libroblox.so
+SHA1-Digest: Lmc3/Y6yFOmlBsD1NVn8YQn532A=
+
+Name: res/drawable-xxhdpi/ic_launcher.png
+SHA1-Digest: cmRkiIyClUUEoR1V1BDPLC5hkic=
+
+Name: res/drawable-xhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: wDdGrtP4hbug9WTBpZLiwRSklx8=
+
+Name: res/drawable-xxhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: oXvsxRduewckX2PpVNbGOrtCIEg=
+
+Name: res/layout/fragment_sign_up_phone.xml
+SHA1-Digest: kh3sCqucPofF/PXKSmH/ZtUX5fo=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_light.
+ 9.png
+SHA1-Digest: uYbNbS6ewp62Oglvgvhkpwdr+Gw=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: G6dSngXLOt8M2G3S042PH/IFdHQ=
+
+Name: res/layout/fragment_about.xml
+SHA1-Digest: DLB1XyMPfJbrNFf628miDcZ3kXs=
+
+Name: res/raw/sidebar_json
+SHA1-Digest: EnCjfC+We5BZt2DqN1v8H9lz7Mg=
+
+Name: res/drawable/login_button_up.png
+SHA1-Digest: n3YLe5lxirfxKdMNTHnfJXVbpU0=
+
+Name: res/drawable/common_signin_btn_text_light.xml
+SHA1-Digest: Tl/CRC661AiKQbS6mEjS69JpIKs=
+
+Name: res/layout/fragment_about_phone.xml
+SHA1-Digest: B1gTQwkYpG/YqJ1CMQTRFtbnr2k=
+
+Name: res/drawable/sb_my_roblox.png
+SHA1-Digest: yZihHCxpiJbWCBM1e6zwdD98D8w=
+
+Name: res/drawable/community_down2x.png
+SHA1-Digest: Zwf/cN6n7+X3cCXxdq6Gv8ZSd5Y=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: swa73YtcMLdXPaLTvsPkWMSqiTs=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: wghq+1n+225g42NomeJBVq1asbA=
+
+Name: res/drawable/sb_community.png
+SHA1-Digest: ZZesK+65bKteHGARaeF2mdzA8vU=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: MM6hMhZkPaGxCxheG/Up6ogBO9I=
+
+Name: res/drawable-xhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: YjePEusTruMQqGykyZC3YadgHXU=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_light.9
+ .png
+SHA1-Digest: L+dDXoYsmH3wpcqAS1SeNuS0Qvs=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: Xfc+Al09Xssx0kcQurcYDdc2Rv8=
+
+Name: res/drawable/about_icon.png
+SHA1-Digest: 7P2VkG0UwTWVsmKM5EgY5PZa0HY=
+
+Name: res/drawable-hdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: NhC9xcXAAQrg4plGFPNJyT9d0Wk=
+
+Name: res/drawable/sb_purchase.png
+SHA1-Digest: T1/pwa8mQhMPYTQcO8Lxe1rz/Ro=
+
+Name: res/drawable-mdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: w9nM5ZQOG8kwXgH6dAeb9/Cb8M8=
+
+Name: res/drawable/grey.png
+SHA1-Digest: Svyk06xN82d+LatUlXokY073nyI=
+
+Name: res/layout/fragment_sign_up.xml
+SHA1-Digest: YlBzv4qU90CWS0+Q8DO58E9iMYo=
+
+Name: res/drawable-xxhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: ZXQOMXYIiWwII7vGmY3zRnMYg+8=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: C4AJ+Ob990/Kj24MBAlX2ur4jcs=
+
+Name: res/color/common_signin_btn_text_dark.xml
+SHA1-Digest: 1hZsl5VnZv9KAgXEwZv43wjwmtI=
+
+Name: res/drawable-xxhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: ccNxg4V3GGhXMk1DBWF6Fj6tzRE=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: /k94eDdWzgjVJYxhVFR6eQ46xzk=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: kv/AI+kY5TjjoX1O0j58MBzxAI0=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: fo9mhTTON+2P+pn3WbyuJPIt3aM=
+
+Name: res/drawable-hdpi/ic_plusone_small_off_client.png
+SHA1-Digest: 98br5LtZ8pDpWGlHJ+uz9smDZgg=
+
+Name: lib/armeabi/libfmodex.so
+SHA1-Digest: HrP0wRvs/UyZx/MQR3ZWWMHVNp8=
+
+Name: res/drawable-xhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: 2HLt+gKVr7onG6kGTzG+1iIFXJ8=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: 77jPZOcgtvqWgvDMxyDkTsQlrCM=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: +AzbOMCoOhPc1BU3P9f5v5SGwpk=
+
+Name: res/drawable/leaderboards_button2x.xml
+SHA1-Digest: 823uMZMkyZVZpxC5lj8fkKRTegU=
+
+Name: res/drawable/sign_up_checkmark.png
+SHA1-Digest: H6mim8yS/JPECNlO2ONKPKBB9HU=
+
+Name: res/drawable-mdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: AZnQe1K2q3TpZBvPmp0YyyPZIZc=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: lWs4d261JPPuk3EUuccIGCrtIls=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_dark.9.
+ png
+SHA1-Digest: yQhKynG7vEeGDL9MV+NI102w+vk=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: 3YqRgx5+24C25r+ci4mCqZiMLf0=
+
+Name: res/drawable/default_thumbnail.png
+SHA1-Digest: IZ/9rclu6pdQqhIOfeYH90D92vc=
+
+Name: res/layout/activity_native_main.xml
+SHA1-Digest: KRQRK+cWUjogNNrBDaZJa9yDsac=
+
+Name: res/layout/sidebar_item.xml
+SHA1-Digest: fjWEt6f/K4n0GAu2J2izgYDzO/4=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: yZdoTSukumfGKpt5ZzQvr86i5ts=
+
+Name: res/drawable-xxhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: GMp3Y8kOR/Z4lGX9a97YQiEp0GA=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: aMqeXcINaPWGiLT1fr3VYPwzcc4=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_dark.9
+ .png
+SHA1-Digest: KkGxytMMK7zq5Yp22eIecNt87Og=
+
+Name: res/drawable/sb_catalog.png
+SHA1-Digest: hlfs9K+rHk3MLfaUmljtWaRekwM=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: 1lmxdMqqR05NGCIicX5/go4klZ8=
+
+Name: res/drawable-hdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: v5rLo21V7LjUi/+ipDU5fxaD+Y8=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: omAXquwzcPn18tEZRYr8IO45zFo=
+
+Name: res/drawable/common_signin_btn_icon_dark.xml
+SHA1-Digest: of44yT93qiRwROki40lRGdOvjH4=
+
+Name: res/drawable/community2x.png
+SHA1-Digest: Ijk0IjbYXtVakq50dFOe7L/ZXLo=
+
+Name: res/drawable/profile2x.png
+SHA1-Digest: 94dCSXb8PwXhQdeGVZffM7twrdA=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: vGK2Dmvv4ROeijEyHCYXRWdCvLU=
+
+Name: res/drawable-mdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: Ny6NCouMD/K+C9NEl7O5JbfBYGU=
+
+Name: res/drawable/home_bkg_phone.png
+SHA1-Digest: 3ArDRMxixT7bd/MS7Rf3dKHWvQI=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: bTGqnHmpHbNQX33NbQgj3q2rA3w=
+
+Name: res/drawable-hdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: u9m8DNPyctAszy/bxpNhW/anLw8=
+
+Name: res/drawable/builders_club2x.png
+SHA1-Digest: /zWEwvZAEQwwHNMntfpvCnOaxSc=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: UcDyJtsKn6Pfa74wTCnvCu1YQj0=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: HApNmWi/Rv0fhLfK8ttcitINA6o=
+
+Name: res/drawable/sb_indicator_none.png
+SHA1-Digest: Y73arFFe1d28f1pbJRnIx98gnGs=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: 8rjioa2teLNkgsqcruiSTymhkuo=
+
+Name: res/drawable/login_button.xml
+SHA1-Digest: dQUZjXyjmRf3ffBQDiHKnZDZN+U=
+
+Name: res/drawable/messages_button2x.xml
+SHA1-Digest: hjjX5+aehlg2kG8OYZWtkzWDOoM=
+
+Name: res/layout/activity_fragment_test.xml
+SHA1-Digest: 8Y2kjcEWr0BHf0FuHGCtdhc/xcY=
+
+Name: res/drawable/inventory_down2x.png
+SHA1-Digest: ECNbmcok+pGGUfTZ8iskKNvv33g=
+
+Name: res/drawable/catalog_down2x.png
+SHA1-Digest: tjAK3XzwPMANE7aXUEpyf6phdVw=
+
+Name: res/anim/in_from_right.xml
+SHA1-Digest: ejpFsVvKNE8TBEz0Aipdf/ql+eQ=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: Fg40yBi/GQncL03D6nRN4pQwu/M=
+
+Name: res/layout/fragment_games_page_row.xml
+SHA1-Digest: pfyBORK6QABmZA0rTGPW853ijH0=
+
+Name: res/drawable/groups_down2x.png
+SHA1-Digest: MZSKKIMILbdjuQ2bg9mrJvosXBw=
+
+Name: res/drawable-mdpi/ic_plusone_small_off_client.png
+SHA1-Digest: sCsMl2sWBCzx05IYByyFEybOuUo=
+
+Name: res/drawable-mdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: kyHiqcmN6cPNMCcegoXmPnCnZdE=
+
+Name: res/drawable/builders_button_club2x.xml
+SHA1-Digest: Tp82TsMbZMwXIjCpogU57oUMJMo=
+
+Name: res/anim/in_from_left.xml
+SHA1-Digest: hvmf0921x827ChYn6j8lKJxRfpk=
+
+Name: res/drawable/inventory2x.png
+SHA1-Digest: XfRsf5ngTTdsrjAeQ9s2UqPAC4E=
+
+Name: res/layout/activity_glview.xml
+SHA1-Digest: MIfl43DABQa6Dwfn1jphDcSt+0M=
+
+Name: res/drawable/sb_bullet.png
+SHA1-Digest: ub9aKrRqS+xepBIFDXcehupxTMw=
+
+Name: res/drawable/groups2x.png
+SHA1-Digest: wnkFCuqbwfH1VqsaMVZq58ZmNZI=
+
+Name: res/drawable/games_button2x.xml
+SHA1-Digest: /Wp9vDxbVkGX5mN8mE9mIwlYmg0=
+
+Name: res/drawable/sb_develop.png
+SHA1-Digest: Xb155x1v/E//sKn0xbSzjkC/G/I=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: SwsS9XBXNBA/Eiucy7Vzlv2dB4I=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_focus_light.9.
+ png
+SHA1-Digest: SHBmGa5OgUAQ8xxeqGEldB43pks=
+
+Name: res/anim/out_to_right.xml
+SHA1-Digest: CbDU4J8bubB44FCivEjzMd/ebXI=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: 3gRQfCfX008WteD22t55Bt5k5qw=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: NY21Bk2QFwmh17REpjWWNJjl4v0=
+
+Name: assets/main.1.com.roblox.client.obb
+SHA1-Digest: zI0QSyjGiTZRGpuoWc2EDs91qPw=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: Uthv9sdO+hHs+jWv7hdCnsqHeOc=
+
+Name: res/layout/activity_curltest.xml
+SHA1-Digest: sAZtkbzvOXvjMmpk6WkFP5eBRR4=
+
+Name: res/drawable/games2x.png
+SHA1-Digest: ++b8vgMjB4D8STlvsPxYTinMOUE=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: 3deWsrqD8SKtrToeWRXE3onNeYY=
+
+Name: res/drawable-mdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: 6eT2kB9+PoddRN6pi6C0AgNOsQ8=
+
+Name: res/layout/fragment_games_page_item.xml
+SHA1-Digest: utqS9rTYQfkHB0nWwBnoCei1YdI=
+
+Name: resources.arsc
+SHA1-Digest: 9ZYxfyLklWv55WFPll+iLStjcTM=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: kB3RXWlJiEo+Ef9dgTuowQDkDgM=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: hvij9qGmWAPCJqFVptwVTuyRWoI=
+
+Name: AndroidManifest.xml
+SHA1-Digest: upnRhWMoghm4YYxEwc9kgpSMK1E=
+
+Name: res/drawable/logout_phone.png
+SHA1-Digest: 7t/8LsApxQpAMm0BoTPBVgXL1Fo=
+
+Name: res/layout/fragment_web_view.xml
+SHA1-Digest: 7ju0zRA4WmSWYFz/S+rXY9u/ryk=
+
+Name: res/color/common_signin_btn_text_light.xml
+SHA1-Digest: F9XYu1GvczMBCPIKwvaymfaDNl4=
+
+Name: res/drawable/sb_forum.png
+SHA1-Digest: w5yLAl6EQA/HvWiIBhIGmB3fIMw=
+
+Name: res/drawable-mdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: ds+f/lFZwVRaWXjupvg4SfKp2ME=
+
+Name: res/drawable/groups_button2x.xml
+SHA1-Digest: +xiW4uW8yDbLMK49ywc9LeWz/zI=
+
+Name: res/drawable/common_signin_btn_icon_light.xml
+SHA1-Digest: BUFFvb/8Hg00JPuPFwO3qtdp8k4=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: hDGrMjFV+Q1QPeW6kJWzL1HmWL4=
+
+Name: res/drawable/builders_club_down2x.png
+SHA1-Digest: rgp+OuheaJ3S6wy076PoglRtCJA=
+
+Name: classes.dex
+SHA1-Digest: xAgXqFCr36b+gLraN1+zwqlI0mM=
+
+Name: res/drawable/hamburger.png
+SHA1-Digest: WsPXFQZ6ZbbCLyqHAB1tAoaghR0=
+
+Name: res/drawable/crate.png
+SHA1-Digest: iV8yb0FDeH3yer21FnG6travwzE=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: 9W0T55fo9aapYdMoOLL5e3D7Z2g=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: VdvSR3/rVDSxjkN3bmqVWMdUCCc=
+
+Name: res/drawable/common_signin_btn_text_dark.xml
+SHA1-Digest: octRWVSO/dx1maT2sWaErWMcrgs=
+
+Name: res/anim/out_to_left.xml
+SHA1-Digest: sYPQb5W7xn+wZfTvaLWYxGJIfsc=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: uZUhJWQQ+oWuxh4HW+1oi8ttEsc=
+
+Name: res/drawable/sb_indicator_closed.png
+SHA1-Digest: r0PXHncT16/N/1J6Fn4+zwBmlxY=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest: RjDNBE2cf+clJGk/BZCC8Biyvh0=
+
+Name: res/drawable-mdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: 8HFBy6CCPO1ERPwvdY0jFM5WrsA=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: C76Mwxo2BWPcWaN1Moj3gH+Etds=
+
+Name: res/drawable/messages2x.png
+SHA1-Digest: NzzxviY4oY62IaO/mg0FGknHEBE=
+
+Name: res/drawable-mdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: Xr9Kvpno/9I8LDq8v90Fopa1RrI=
+
+Name: res/drawable-mdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: p6WFfopAJUpe9SAbwumQyu6etVM=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: PASuSYWH5jIh3TBQ0qJrFvpNWC4=
+
+Name: res/drawable/leaderboards_down2x.png
+SHA1-Digest: tLJ6dO4X+svl/aDefiUS9SB3qh4=
+
+Name: res/layout/activity_webview.xml
+SHA1-Digest: nXYuvBXrkX56zRV9Hm35qaNmZCU=
+
+Name: res/drawable/messages_down2x.png
+SHA1-Digest: 99XpBv+ZQ/rMe8yJGBKZNZD8gDs=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: e+Yu+mXRMQJmDaK6PjiOP5g6JTg=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: NhAJ2PqfJ8jvnQmdWdP1Y7fLbB8=
+
+Name: res/drawable-xxxhdpi/ic_launcher.png
+SHA1-Digest: Q4S2B0sDkiRcT/DUpfHgNhs7qm0=
+
+Name: res/drawable/catalog_button2x.xml
+SHA1-Digest: pR7SWxe6W8Weqbwv3NSxXrw+vOU=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_light.
+ 9.png
+SHA1-Digest: YZeA0tAGTQ6icaxac8E/r3cjsOs=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: zhNBLqbyZHP2zoNyYoW2pZEQgpg=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: r6bLnQaCF+JDCSyb8cNXQ5ouI40=
+
+Name: res/drawable/coverpagetablet03.png
+SHA1-Digest: yLqVMvEXPQxMVPlTzvusH7sboP4=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_dark.9.
+ png
+SHA1-Digest: rDdeu7VRA/89VmPJW7JOWsxcgJc=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: 6A4FzX4yLNrUC550sx8KBd/4oK0=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_light.9
+ .png
+SHA1-Digest: O4RXQfj18PDDfC6XVznWqLupHgg=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: aPxNzja8/HLMOYVcjsH5mpC2QFY=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: NvcUhe0KQo4GD0+eVgFd+fFAQAs=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: dFqlBbQlUTGg/YzNQZQrtmm8fus=
+
+Name: res/drawable/roblox_logo_177px.png
+SHA1-Digest: GVX6KW/hX6O3hS+iDg4ZpWRok+E=
+
+Name: res/drawable/catalog2x.png
+SHA1-Digest: /fJxwv9djugN+lVEWUNB3oP9cgQ=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: kRsGqCmu8Bd39WDzj6wp8ZCz06o=
+
+Name: res/layout/activity_native_sidebar.xml
+SHA1-Digest: F5j+hR/pdT6iVjGcUdl1BnTCzCw=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: 2FyDcBF+AimgU1vBr5HYBzBaNAs=
+
+Name: res/drawable/lefthand_navigation_background2x.png
+SHA1-Digest: pe4TDc7DYCc9jaDIjMzkhDKFM/Y=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: ndqXNpDkzBf7ZV8l3+SrQBLONCw=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_light.9.
+ png
+SHA1-Digest: wdPAhdfZAby9lK/oElkDbvCZkWI=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_light.9.
+ png
+SHA1-Digest: MLLHusvDLAd3GP9BS7RCOfv1mck=
+
+Name: res/drawable-xhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: 7tZIRcxrlk4z2T0GUvJ6lhN36BY=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: eJvnoa0VBs4YqPpcsD6gvjI9g6s=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: vgV6qtSN/tCF8z3jydixfLTTByo=
+
+Name: res/drawable-mdpi/common_signin_btn_icon_disabled_focus_light.9.
+ png
+SHA1-Digest: nrSxg0LIkkWry+DcdNu+1t5w2qo=
+
+Name: res/drawable/sb_sponsor.png
+SHA1-Digest: 3Kkwp+zyFkwtOAWDQqZgyJtoE1w=
+
+Name: res/drawable/sb_account.png
+SHA1-Digest: uRc22zF777fqt98ajN+PRfM73wc=
+
+Name: res/xml/android_tracker.xml
+SHA1-Digest: sRoAp0N6yaljKaAzfvxISgeYz0g=
+
+Name: res/drawable/leaderboards2x.png
+SHA1-Digest: 1L19/9a3PAHgfohA0LvLqX1gp30=
+
+Name: res/layout/sidebar_details.xml
+SHA1-Digest: /glrBqHfZHxolxLj5UVsdD8hPTE=
+
+Name: res/drawable/home_bkg.png
+SHA1-Digest: BKsTOPuKutdzy+NgtD7bFfkw6so=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: qrv+MxaSHPb1xDX9idK0qyd01Eo=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: oWlxcBWZep5H5+GfnzDDG417Xsg=
+
+Name: assets/fingerprint.txt
+SHA1-Digest: i/XKoIQa/ck+6yo4jHfG22nJJvM=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: kFWepqZHCMDIpmtVPB+qS99Nb9U=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_dark.9
+ .png
+SHA1-Digest: KwNPKBM7RxeQyw8Cfe119sGY4i4=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: j5kufN4qd7ztpO8p5kOM2CfmqRg=
+
+Name: res/drawable/profile_down2x.png
+SHA1-Digest: ZKpOdCS2sJOGZuCxVAOsMHjsWE8=
+
+Name: res/drawable/games_disabled2x.png
+SHA1-Digest: cV/Tn4Nzi2zXTY4qXobIDNQvX0A=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: 1m9cgpCgzS5BBoobKByR5ytFp0o=
+
+Name: res/drawable/sb_indicator_open.png
+SHA1-Digest: ZNe1b1rFIrtwGt4mxiDCY/z1S94=
+
+Name: res/layout/activity_native_main_phone.xml
+SHA1-Digest: I/LprPzcxx3dhVpOXeyV/hjxYCE=
+
+Name: res/drawable/login_button_down.png
+SHA1-Digest: 9LGIuC262ms61/jHpgKrL8MflqI=
+
