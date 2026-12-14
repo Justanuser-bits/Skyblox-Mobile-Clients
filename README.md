@@ -9,7 +9,7 @@ Archive of decompiled older Roblox Android apps, modified to connect to Skyblox 
 ◐ 2017
 ● 2018
 ● 2019
-○ 2020
+◐ 2020
 ○ 2021 
 ○ 2022
 ○ 2023
