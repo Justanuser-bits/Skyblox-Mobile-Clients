@@ -6,3 +6,4 @@
 *.py
 *.txt
 *.idsig
+!*/assets/fingerprint.txt
