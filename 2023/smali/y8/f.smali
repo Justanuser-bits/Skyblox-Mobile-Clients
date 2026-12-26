@@ -1,0 +1,79 @@
+.class public Ly8/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static final a:Ly8/g;
+
+.field private static final b:[Lc9/a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    const-string v1, "kotlin.reflect.jvm.internal.ReflectionFactoryImpl"
+
+    .line 1
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v1
+
+    .line 2
+    invoke-virtual {v1}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ly8/g;
+    :try_end_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-object v0, v1
+
+    goto :goto_0
+
+    :catch_0
+    nop
+
+    :goto_0
+    if-eqz v0, :cond_0
+
+    goto :goto_1
+
+    .line 3
+    :cond_0
+    new-instance v0, Ly8/g;
+
+    invoke-direct {v0}, Ly8/g;-><init>()V
+
+    :goto_1
+    sput-object v0, Ly8/f;->a:Ly8/g;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Lc9/a;
+
+    .line 4
+    sput-object v0, Ly8/f;->b:[Lc9/a;
+
+    return-void
+.end method
+
+.method public static a(Ly8/e;)Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, Ly8/f;->a:Ly8/g;
+
+    invoke-virtual {v0, p0}, Ly8/g;->b(Ly8/e;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

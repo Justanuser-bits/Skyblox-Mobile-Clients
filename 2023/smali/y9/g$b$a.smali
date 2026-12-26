@@ -1,0 +1,169 @@
+.class Ly9/g$b$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ly9/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ly9/g$b;->z(Ly9/d;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ly9/d<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ly9/d;
+
+.field final synthetic b:Ly9/g$b;
+
+
+# direct methods
+.method constructor <init>(Ly9/g$b;Ly9/d;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    iput-object p2, p0, Ly9/g$b$a;->a:Ly9/d;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic c(Ly9/g$b$a;Ly9/d;Ljava/lang/Throwable;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Ly9/g$b$a;->e(Ly9/d;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public static synthetic d(Ly9/g$b$a;Ly9/d;Ly9/t;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Ly9/g$b$a;->f(Ly9/d;Ly9/t;)V
+
+    return-void
+.end method
+
+.method private synthetic e(Ly9/d;Ljava/lang/Throwable;)V
+    .locals 1
+
+    iget-object v0, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    invoke-interface {p1, v0, p2}, Ly9/d;->a(Ly9/b;Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method private synthetic f(Ly9/d;Ly9/t;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    iget-object v0, v0, Ly9/g$b;->g:Ly9/b;
+
+    invoke-interface {v0}, Ly9/b;->e()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    iget-object p2, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Canceled"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {p1, p2, v0}, Ly9/d;->a(Ly9/b;Ljava/lang/Throwable;)V
+
+    goto :goto_0
+
+    .line 3
+    :cond_0
+    iget-object v0, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    invoke-interface {p1, v0, p2}, Ly9/d;->b(Ly9/b;Ly9/t;)V
+
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ly9/b;Ljava/lang/Throwable;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ly9/b<",
+            "TT;>;",
+            "Ljava/lang/Throwable;",
+            ")V"
+        }
+    .end annotation
+
+    iget-object p1, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    iget-object p1, p1, Ly9/g$b;->f:Ljava/util/concurrent/Executor;
+
+    iget-object v0, p0, Ly9/g$b$a;->a:Ly9/d;
+
+    new-instance v1, Ly9/h;
+
+    invoke-direct {v1, p0, v0, p2}, Ly9/h;-><init>(Ly9/g$b$a;Ly9/d;Ljava/lang/Throwable;)V
+
+    invoke-interface {p1, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public b(Ly9/b;Ly9/t;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ly9/b<",
+            "TT;>;",
+            "Ly9/t<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    iget-object p1, p0, Ly9/g$b$a;->b:Ly9/g$b;
+
+    iget-object p1, p1, Ly9/g$b;->f:Ljava/util/concurrent/Executor;
+
+    iget-object v0, p0, Ly9/g$b$a;->a:Ly9/d;
+
+    new-instance v1, Ly9/i;
+
+    invoke-direct {v1, p0, v0, p2}, Ly9/i;-><init>(Ly9/g$b$a;Ly9/d;Ly9/t;)V
+
+    invoke-interface {p1, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    return-void
+.end method

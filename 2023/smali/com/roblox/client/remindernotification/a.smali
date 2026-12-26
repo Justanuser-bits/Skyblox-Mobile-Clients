@@ -1,0 +1,894 @@
+.class public Lcom/roblox/client/remindernotification/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static final a:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/UUID;->hashCode()I
+
+    move-result v0
+
+    sput v0, Lcom/roblox/client/remindernotification/a;->a:I
+
+    return-void
+.end method
+
+.method static a(Landroid/content/Context;)V
+    .locals 3
+
+    const-string v0, "ReminderNotificationHelper"
+
+    const-string v1, "clearing preferences"
+
+    .line 1
+    invoke-static {v0, v1}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    invoke-static {p0}, La7/q;->e(Landroid/content/Context;)La7/q;
+
+    move-result-object v0
+
+    .line 3
+    invoke-virtual {v0}, La7/q;->f()Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "TimeSinceLastSignedIn"
+
+    .line 4
+    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    const-string v1, "LastSignedUpUsername"
+
+    .line 5
+    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    const-string v1, "LastSignedUpTime"
+
+    .line 6
+    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 7
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 8
+    new-instance v0, Landroid/content/ComponentName;
+
+    const-class v1, Lcom/roblox/client/startup/BootCompletedBroadcastReceiver;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 9
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p0
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    .line 10
+    invoke-virtual {p0, v0, v1, v2}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
+
+    return-void
+.end method
+
+.method private static b(J)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 2
+    new-instance v1, Lcom/roblox/client/datastructures/NameValuePair;
+
+    invoke-static {p0, p1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "triggerDate"
+
+    invoke-direct {v1, p1, p0}, Lcom/roblox/client/datastructures/NameValuePair;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    const-string p0, "alarmSetToTrigger"
+
+    const-string p1, "reminderNotification"
+
+    .line 3
+    invoke-static {p0, p1, v0}, Lcom/roblox/client/c0;->j(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method private static c()V
+    .locals 2
+
+    const-string v0, "reminderNotificationClicked"
+
+    const-string v1, "reminderNotification"
+
+    invoke-static {v0, v1}, Lcom/roblox/client/c0;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private static d(Ljava/lang/String;)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 2
+    new-instance v1, Lcom/roblox/client/datastructures/NameValuePair;
+
+    const-string v2, "reason"
+
+    invoke-direct {v1, v2, p0}, Lcom/roblox/client/datastructures/NameValuePair;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    const-string p0, "reminderNotificationNotShown"
+
+    const-string v1, "reminderNotification"
+
+    .line 3
+    invoke-static {p0, v1, v0}, Lcom/roblox/client/c0;->j(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method private static e()V
+    .locals 2
+
+    const-string v0, "reminderNotificationShown"
+
+    const-string v1, "reminderNotification"
+
+    invoke-static {v0, v1}, Lcom/roblox/client/c0;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private static f(La7/q;)J
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, La7/q;->f()Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v0, "AlarmTriggerTime"
+
+    const-wide/16 v1, -0x1
+
+    .line 2
+    invoke-interface {p0, v0, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method private static g(Landroid/content/Context;)Landroid/content/Intent;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lu6/f;->o:Lu6/f;
+
+    invoke-static {p0, v0}, Lcom/roblox/client/startup/ActivitySplash;->L1(Landroid/content/Context;Lu6/f;)Landroid/content/Intent;
+
+    move-result-object p0
+
+    const v0, 0x10008000
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/content/Intent;->setFlags(I)Landroid/content/Intent;
+
+    return-object p0
+.end method
+
+.method private static h(Landroid/content/Context;)Landroid/app/PendingIntent;
+    .locals 3
+
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->g(Landroid/content/Context;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    const/high16 v1, 0x8000000
+
+    invoke-static {v1}, Lcom/roblox/client/e;->B0(I)I
+
+    move-result v1
+
+    const/16 v2, 0x3e8
+
+    invoke-static {p0, v2, v0, v1}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static i(Landroid/content/Context;)Landroid/app/PendingIntent;
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/content/Intent;
+
+    const-class v1, Lcom/roblox/client/remindernotification/ReminderNotificationBroadcastReceiver;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v1, "reminder_notification_dismissed"
+
+    .line 2
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    const/high16 v1, 0x10000000
+
+    .line 3
+    invoke-static {v1}, Lcom/roblox/client/e;->B0(I)I
+
+    move-result v1
+
+    const/16 v2, 0x3e9
+
+    invoke-static {p0, v2, v0, v1}, Landroid/app/PendingIntent;->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static j(La7/q;)Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, La7/q;->f()Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v0, "LastSignedUpUsername"
+
+    const-string v1, ""
+
+    .line 2
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static k(Landroid/content/Context;)Landroid/app/PendingIntent;
+    .locals 3
+
+    .line 1
+    new-instance v0, Landroid/content/Intent;
+
+    const-class v1, Lcom/roblox/client/remindernotification/ReminderNotificationBroadcastReceiver;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v1, "reminder_notification_alarm_triggered"
+
+    .line 2
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    const/high16 v1, 0x10000000
+
+    .line 3
+    invoke-static {v1}, Lcom/roblox/client/e;->B0(I)I
+
+    move-result v1
+
+    const/16 v2, 0x3ea
+
+    invoke-static {p0, v2, v0, v1}, Landroid/app/PendingIntent;->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static l(La7/q;)J
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, La7/q;->f()Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v0, "LastSignedUpTime"
+
+    const-wide/16 v1, -0x1
+
+    .line 2
+    invoke-interface {p0, v0, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method private static m(La7/q;)J
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, La7/q;->f()Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v0, "TimeSinceLastSignedIn"
+
+    const-wide/16 v1, -0x1
+
+    .line 2
+    invoke-interface {p0, v0, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method private static n(La7/q;)Z
+    .locals 6
+
+    .line 1
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->m(La7/q;)J
+
+    move-result-wide v0
+
+    .line 2
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->l(La7/q;)J
+
+    move-result-wide v2
+
+    const-wide/32 v4, 0x5265c00
+
+    add-long/2addr v2, v4
+
+    cmp-long p0, v2, v0
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method private static o()Z
+    .locals 1
+
+    invoke-static {}, Lq5/b;->f()Lq5/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lq5/b;->l()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method private static p(La7/q;)Z
+    .locals 6
+
+    .line 1
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->j(La7/q;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2
+    invoke-static {}, Lz6/c;->d()Lz6/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lz6/c;->m()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3
+    invoke-static {}, Lq5/g;->e()Lq5/g;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lq5/g;->g()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, -0x1
+
+    cmp-long v5, v1, v3
+
+    if-eqz v5, :cond_0
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method public static q(Landroid/content/Context;)V
+    .locals 2
+
+    const-string v0, "notification"
+
+    .line 1
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/app/NotificationManager;
+
+    if-eqz p0, :cond_0
+
+    const-string v0, "ReminderNotificationHelper"
+
+    const-string v1, "Canceling reminder notification."
+
+    .line 2
+    invoke-static {v0, v1}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 3
+    sget v0, Lcom/roblox/client/remindernotification/a;->a:I
+
+    const-string v1, "ReminderNotificationABTestTAG"
+
+    invoke-virtual {p0, v1, v0}, Landroid/app/NotificationManager;->cancel(Ljava/lang/String;I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method static r(Landroid/content/Context;)V
+    .locals 6
+
+    .line 1
+    invoke-static {}, Lcom/roblox/client/remindernotification/a;->o()Z
+
+    move-result v0
+
+    const-string v1, "ReminderNotificationHelper"
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "App in foreground. No need to show notification."
+
+    .line 2
+    invoke-static {v1, p0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-string p0, "appIsVisible"
+
+    .line 3
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->d(Ljava/lang/String;)V
+
+    return-void
+
+    .line 4
+    :cond_0
+    invoke-static {p0}, La7/q;->e(Landroid/content/Context;)La7/q;
+
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0}, Lcom/roblox/client/remindernotification/a;->n(La7/q;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    const-string p0, "App recently used. No need to show notification."
+
+    .line 6
+    invoke-static {v1, p0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-string p0, "userActiveBeforeXDays"
+
+    .line 7
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->d(Ljava/lang/String;)V
+
+    return-void
+
+    .line 8
+    :cond_1
+    invoke-static {v0}, Lcom/roblox/client/remindernotification/a;->p(La7/q;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    const-string p0, "Different user logged in."
+
+    .line 9
+    invoke-static {v1, p0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-string p0, "userLoggedOut"
+
+    .line 10
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->d(Ljava/lang/String;)V
+
+    return-void
+
+    .line 11
+    :cond_2
+    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/Locale;->getLanguage()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v2, Ljava/util/Locale;
+
+    const-string v3, "en"
+
+    invoke-direct {v2, v3}, Ljava/util/Locale;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Ljava/util/Locale;->getLanguage()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    const-string p0, "Feature available only in English."
+
+    .line 12
+    invoke-static {v1, p0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-string p0, "localeNotValid"
+
+    .line 13
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->d(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_3
+    const-string v0, "Creating reminder notification."
+
+    .line 14
+    invoke-static {v1, v0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 15
+    new-instance v0, Lx/j$d;
+
+    const-string v1, "channel_general"
+
+    invoke-direct {v0, p0, v1}, Lx/j$d;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 16
+    sget v1, Lcom/roblox/client/t;->t:I
+
+    invoke-virtual {v0, v1}, Lx/j$d;->t(I)Lx/j$d;
+
+    .line 17
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->h(Landroid/content/Context;)Landroid/app/PendingIntent;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lx/j$d;->k(Landroid/app/PendingIntent;)Lx/j$d;
+
+    .line 18
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->i(Landroid/content/Context;)Landroid/app/PendingIntent;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lx/j$d;->n(Landroid/app/PendingIntent;)Lx/j$d;
+
+    const/4 v1, 0x1
+
+    .line 19
+    invoke-virtual {v0, v1}, Lx/j$d;->g(Z)Lx/j$d;
+
+    .line 20
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    sget v3, Lcom/roblox/client/y;->a:I
+
+    invoke-static {v2, v3}, Landroid/graphics/BitmapFactory;->decodeResource(Landroid/content/res/Resources;I)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Lx/j$d;->p(Landroid/graphics/Bitmap;)Lx/j$d;
+
+    .line 21
+    sget v2, Lcom/roblox/client/z;->z3:I
+
+    invoke-virtual {p0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Lx/j$d;->m(Ljava/lang/CharSequence;)Lx/j$d;
+
+    .line 22
+    invoke-static {}, Lz6/c;->d()Lz6/c;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lz6/c;->m()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    .line 23
+    :try_start_0
+    invoke-static {}, Lcom/roblox/client/e;->N()Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v5, v1, [Ljava/lang/Object;
+
+    aput-object v2, v5, v3
+
+    invoke-static {v4, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
+    :try_end_0
+    .catch Ljava/util/IllegalFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    new-array v4, v1, [Ljava/lang/Object;
+
+    aput-object v2, v4, v3
+
+    const-string v5, "%1$s, check out these top games!"
+
+    .line 24
+    invoke-static {v5, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "Illegal format exception on reminder notification short text."
+
+    .line 25
+    invoke-static {v5}, Ld4/d;->e(Ljava/lang/String;)V
+
+    .line 26
+    :goto_0
+    invoke-virtual {v0, v4}, Lx/j$d;->l(Ljava/lang/CharSequence;)Lx/j$d;
+
+    .line 27
+    :try_start_1
+    invoke-static {}, Lcom/roblox/client/e;->O()Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v5, v1, [Ljava/lang/Object;
+
+    aput-object v2, v5, v3
+
+    invoke-static {v4, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_1
+    .catch Ljava/util/IllegalFormatException; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto :goto_1
+
+    :catch_1
+    new-array v1, v1, [Ljava/lang/Object;
+
+    aput-object v2, v1, v3
+
+    const-string v2, "%1$s, play the most popular games on Roblox now!"
+
+    .line 28
+    invoke-static {v2, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "Illegal format exception on reminder notification long text."
+
+    .line 29
+    invoke-static {v2}, Ld4/d;->e(Ljava/lang/String;)V
+
+    .line 30
+    :goto_1
+    new-instance v2, Lx/j$b;
+
+    invoke-direct {v2}, Lx/j$b;-><init>()V
+
+    invoke-virtual {v2, v1}, Lx/j$b;->h(Ljava/lang/CharSequence;)Lx/j$b;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lx/j$d;->v(Lx/j$e;)Lx/j$d;
+
+    .line 31
+    invoke-static {p0}, Lx/m;->b(Landroid/content/Context;)Lx/m;
+
+    move-result-object p0
+
+    .line 32
+    invoke-virtual {p0}, Lx/m;->a()Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    const-string v1, "notificationsDisabled"
+
+    const-string v2, "reminderNotification"
+
+    .line 33
+    invoke-static {v1, v2}, Lcom/roblox/client/c0;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 34
+    :cond_4
+    sget v1, Lcom/roblox/client/remindernotification/a;->a:I
+
+    invoke-virtual {v0}, Lx/j$d;->c()Landroid/app/Notification;
+
+    move-result-object v0
+
+    const-string v2, "ReminderNotificationABTestTAG"
+
+    invoke-virtual {p0, v2, v1, v0}, Lx/m;->d(Ljava/lang/String;ILandroid/app/Notification;)V
+
+    .line 35
+    invoke-static {}, Lcom/roblox/client/remindernotification/a;->e()V
+
+    return-void
+.end method
+
+.method public static s(Landroid/content/Intent;)V
+    .locals 2
+
+    if-eqz p0, :cond_0
+
+    .line 1
+    sget-object v0, Lu6/f;->o:Lu6/f;
+
+    const-string v1, "STARTED_FOR_INTENT_KEY"
+
+    .line 2
+    invoke-virtual {p0, v1}, Landroid/content/Intent;->getSerializableExtra(Ljava/lang/String;)Ljava/io/Serializable;
+
+    move-result-object p0
+
+    if-ne v0, p0, :cond_0
+
+    const-string p0, "ReminderNotificationHelper"
+
+    const-string v0, "App opened from reminder notification"
+
+    .line 3
+    invoke-static {p0, v0}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 4
+    invoke-static {}, Lcom/roblox/client/remindernotification/a;->c()V
+
+    :cond_0
+    return-void
+.end method
+
+.method static t(Landroid/content/Context;)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, La7/q;->e(Landroid/content/Context;)La7/q;
+
+    move-result-object v0
+
+    .line 2
+    invoke-static {v0}, Lcom/roblox/client/remindernotification/a;->f(La7/q;)J
+
+    move-result-wide v0
+
+    invoke-static {p0, v0, v1}, Lcom/roblox/client/remindernotification/a;->u(Landroid/content/Context;J)V
+
+    return-void
+.end method
+
+.method private static u(Landroid/content/Context;J)V
+    .locals 5
+
+    .line 1
+    invoke-static {p0}, Lcom/roblox/client/remindernotification/a;->k(Landroid/content/Context;)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    const-string v1, "alarm"
+
+    .line 2
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/app/AlarmManager;
+
+    if-eqz v1, :cond_1
+
+    .line 3
+    invoke-virtual {v1, v0}, Landroid/app/AlarmManager;->cancel(Landroid/app/PendingIntent;)V
+
+    .line 4
+    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v3, 0x17
+
+    const/4 v4, 0x0
+
+    if-lt v2, v3, :cond_0
+
+    .line 5
+    invoke-virtual {v1, v4, p1, p2, v0}, Landroid/app/AlarmManager;->setExactAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V
+
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    invoke-virtual {v1, v4, p1, p2, v0}, Landroid/app/AlarmManager;->setExact(IJLandroid/app/PendingIntent;)V
+
+    .line 7
+    :goto_0
+    new-instance v0, Landroid/content/ComponentName;
+
+    const-class v1, Lcom/roblox/client/startup/BootCompletedBroadcastReceiver;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 8
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p0
+
+    const/4 v1, 0x1
+
+    .line 9
+    invoke-virtual {p0, v0, v1, v1}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
+
+    .line 10
+    invoke-static {p1, p2}, Lcom/roblox/client/remindernotification/a;->b(J)V
+
+    :cond_1
+    return-void
+.end method

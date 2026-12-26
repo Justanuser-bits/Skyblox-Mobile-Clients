@@ -1,0 +1,117 @@
+.class Li0/c0$j;
+.super Li0/c0$i;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Li0/c0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "j"
+.end annotation
+
+
+# instance fields
+.field private o:La0/b;
+
+.field private p:La0/b;
+
+.field private q:La0/b;
+
+
+# direct methods
+.method constructor <init>(Li0/c0;Landroid/view/WindowInsets;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Li0/c0$i;-><init>(Li0/c0;Landroid/view/WindowInsets;)V
+
+    const/4 p1, 0x0
+
+    .line 2
+    iput-object p1, p0, Li0/c0$j;->o:La0/b;
+
+    .line 3
+    iput-object p1, p0, Li0/c0$j;->p:La0/b;
+
+    .line 4
+    iput-object p1, p0, Li0/c0$j;->q:La0/b;
+
+    return-void
+.end method
+
+.method constructor <init>(Li0/c0;Li0/c0$j;)V
+    .locals 0
+
+    .line 5
+    invoke-direct {p0, p1, p2}, Li0/c0$i;-><init>(Li0/c0;Li0/c0$i;)V
+
+    const/4 p1, 0x0
+
+    .line 6
+    iput-object p1, p0, Li0/c0$j;->o:La0/b;
+
+    .line 7
+    iput-object p1, p0, Li0/c0$j;->p:La0/b;
+
+    .line 8
+    iput-object p1, p0, Li0/c0$j;->q:La0/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method g()La0/b;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Li0/c0$j;->p:La0/b;
+
+    if-nez v0, :cond_0
+
+    .line 2
+    iget-object v0, p0, Li0/c0$g;->c:Landroid/view/WindowInsets;
+
+    .line 3
+    invoke-virtual {v0}, Landroid/view/WindowInsets;->getMandatorySystemGestureInsets()Landroid/graphics/Insets;
+
+    move-result-object v0
+
+    invoke-static {v0}, La0/b;->d(Landroid/graphics/Insets;)La0/b;
+
+    move-result-object v0
+
+    iput-object v0, p0, Li0/c0$j;->p:La0/b;
+
+    .line 4
+    :cond_0
+    iget-object v0, p0, Li0/c0$j;->p:La0/b;
+
+    return-object v0
+.end method
+
+.method j(IIII)Li0/c0;
+    .locals 1
+
+    iget-object v0, p0, Li0/c0$g;->c:Landroid/view/WindowInsets;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/view/WindowInsets;->inset(IIII)Landroid/view/WindowInsets;
+
+    move-result-object p1
+
+    invoke-static {p1}, Li0/c0;->t(Landroid/view/WindowInsets;)Li0/c0;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public p(La0/b;)V
+    .locals 0
+
+    return-void
+.end method

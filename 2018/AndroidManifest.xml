@@ -21,7 +21,7 @@
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
-    <application android:allowBackup="true" android:debuggable="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/CommonUI_Messages_Label_Roblox" android:largeHeap="true" android:name="com.roblox.client.RobloxApplication" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/Theme.Roblox.Fullscreen" android:usesCleartextTraffic="true">
+    <application android:allowBackup="true" android:debuggable="true" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="Skyblox (2018)" android:largeHeap="true" android:name="com.roblox.client.RobloxApplication" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/Theme.Roblox.Fullscreen" android:usesCleartextTraffic="true">
         <receiver android:exported="true" android:name="com.google.android.gms.gcm.GcmReceiver" android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
@@ -60,8 +60,8 @@
         <service android:name="com.roblox.client.remindernotification.ReminderNotificationService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <service android:exported="false" android:name="com.roblox.client.RobloxService" android:stopWithTask="false"/>
         <service android:name="com.roblox.client.realtime.RealtimeService"/>
-        <activity android:label="@string/CommonUI_Messages_Label_Roblox" android:launchMode="singleTask" android:name="com.roblox.client.landing.ActivityStartMVP" android:theme="@style/Theme.Roblox" android:windowSoftInputMode="adjustPan"/>
-        <activity android:label="@string/CommonUI_Messages_Label_Roblox" android:launchMode="singleTop" android:name="com.roblox.client.startup.ActivitySplash" android:theme="@style/Theme.Roblox">
+        <activity android:label="Skyblox (2018)" android:launchMode="singleTask" android:name="com.roblox.client.landing.ActivityStartMVP" android:theme="@style/Theme.Roblox" android:windowSoftInputMode="adjustPan"/>
+        <activity android:label="Skyblox (2018)" android:launchMode="singleTop" android:name="com.roblox.client.startup.ActivitySplash" android:theme="@style/Theme.Roblox">
             <intent-filter>
                 <category android:name="android.intent.category.LAUNCHER"/>
                 <action android:name="android.intent.action.MAIN"/>
@@ -76,19 +76,19 @@
                 <data android:scheme="sclient"/>
             </intent-filter>
         </activity>
-        <activity android:alwaysRetainTaskState="true" android:configChanges="orientation|screenSize" android:label="@string/CommonUI_Messages_Label_Roblox" android:launchMode="singleTask" android:name="com.roblox.client.ActivityNativeMain" android:theme="@style/Theme.Roblox" android:windowSoftInputMode="adjustNothing">
+        <activity android:alwaysRetainTaskState="true" android:configChanges="orientation|screenSize" android:label="Skyblox (2018)" android:launchMode="singleTask" android:name="com.roblox.client.ActivityNativeMain" android:theme="@style/Theme.Roblox" android:windowSoftInputMode="adjustNothing">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="orientation|screenSize" android:label="@string/CommonUI_Messages_Label_Roblox" android:launchMode="standard" android:name="com.roblox.client.ActivityGlView" android:process=":glview" android:theme="@style/Theme.Roblox.Dark.Fullscreen" android:windowSoftInputMode="adjustResize">
+        <activity android:configChanges="orientation|screenSize" android:label="Skyblox (2018)" android:launchMode="standard" android:name="com.roblox.client.ActivityGlView" android:process=":glview" android:theme="@style/Theme.Roblox.Dark.Fullscreen" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
-        <activity android:configChanges="orientation|screenSize" android:label="@string/CommonUI_Messages_Label_Roblox" android:launchMode="standard" android:name="com.roblox.client.game.ActivityGame" android:theme="@style/Theme.Roblox.Dark.Fullscreen" android:windowSoftInputMode="adjustResize">
+        <activity android:configChanges="orientation|screenSize" android:label="Skyblox (2018)" android:launchMode="standard" android:name="com.roblox.client.game.ActivityGame" android:theme="@style/Theme.Roblox.Dark.Fullscreen" android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.DEFAULT"/>

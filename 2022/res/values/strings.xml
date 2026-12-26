@@ -479,7 +479,7 @@ Leave these settings blank to use autoconfiguration defaults."</string>
     <string name="Purchasing_RobloxProducts_Response_PurchasingInvalidPurchase">Sorry, your transaction could not be completed.</string>
     <string name="Purchasing_RobloxProducts_Response_PurchasingLimitUnder13">Sorry, your transaction cannot be completed as you have reached a purchasing limit. Please try your transaction again in 24-72 hours. If unsuccessful, you may need to wait up to 30 days to make a new purchase. Purchasing limits cannot be changed or removed.</string>
     <string name="Purchasing_RobloxProducts_Response_UserCancelled">You have cancelled this purchase.</string>
-    <string name="Roblox_Application_Name">Skyblox 2022</string>
+    <string name="Roblox_Application_Name">Skyblox (2022)</string>
     <string name="Search_GlobalSearch_Example_SearchCatalog">Search catalog</string>
     <string name="Search_GlobalSearch_Example_SearchGames">Search</string>
     <string name="Search_GlobalSearch_Example_SearchGroups">Search groups</string>

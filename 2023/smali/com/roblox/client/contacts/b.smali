@@ -1,0 +1,1539 @@
+.class Lcom/roblox/client/contacts/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private final a:Landroid/os/Handler;
+
+.field private b:Ljava/util/TreeMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/TreeMap<",
+            "Ljava/lang/Long;",
+            "Lm4/c;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private c:Lb5/f;
+
+.field private d:La7/t;
+
+.field private e:I
+
+.field private f:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lm4/d;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private g:Ljava/lang/String;
+
+.field private h:J
+
+.field private i:J
+
+.field private j:J
+
+
+# direct methods
+.method constructor <init>(Lb5/f;La7/t;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v0, p0, Lcom/roblox/client/contacts/b;->a:Landroid/os/Handler;
+
+    .line 3
+    iput-object p1, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    .line 4
+    iput-object p2, p0, Lcom/roblox/client/contacts/b;->d:La7/t;
+
+    return-void
+.end method
+
+.method private A(Landroid/database/Cursor;)Lm4/c;
+    .locals 5
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-interface {p1, v0}, Landroid/database/Cursor;->getLong(I)J
+
+    move-result-wide v0
+
+    const/4 v2, 0x2
+
+    .line 2
+    invoke-interface {p1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x3
+
+    .line 3
+    invoke-interface {p1, v3}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 4
+    new-instance v4, Lm4/c;
+
+    invoke-direct {v4, v0, v1, v2}, Lm4/c;-><init>(JLjava/lang/String;)V
+
+    .line 5
+    invoke-virtual {v4, v3}, Lm4/a;->d(Ljava/lang/String;)V
+
+    .line 6
+    invoke-direct {p0, p1, v4}, Lcom/roblox/client/contacts/b;->B(Landroid/database/Cursor;Lm4/c;)V
+
+    return-object v4
+.end method
+
+.method private B(Landroid/database/Cursor;Lm4/c;)V
+    .locals 4
+
+    const/4 v0, 0x1
+
+    .line 1
+    invoke-interface {p1, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 2
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    const/4 v3, -0x1
+
+    sparse-switch v2, :sswitch_data_0
+
+    :goto_0
+    const/4 v0, -0x1
+
+    goto :goto_1
+
+    :sswitch_0
+    const-string v0, "vnd.android.cursor.item/phone_v2"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x3
+
+    goto :goto_1
+
+    :sswitch_1
+    const-string v0, "vnd.android.cursor.item/postal-address_v2"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x2
+
+    goto :goto_1
+
+    :sswitch_2
+    const-string v2, "vnd.android.cursor.item/name"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    goto :goto_0
+
+    :sswitch_3
+    const-string v0, "vnd.android.cursor.item/email_v2"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    :cond_3
+    :goto_1
+    packed-switch v0, :pswitch_data_0
+
+    goto :goto_2
+
+    .line 3
+    :pswitch_0
+    invoke-direct {p0, p2, p1}, Lcom/roblox/client/contacts/b;->z(Lm4/c;Landroid/database/Cursor;)V
+
+    goto :goto_2
+
+    .line 4
+    :pswitch_1
+    invoke-direct {p0, p2, p1}, Lcom/roblox/client/contacts/b;->w(Lm4/c;Landroid/database/Cursor;)V
+
+    goto :goto_2
+
+    .line 5
+    :pswitch_2
+    invoke-direct {p0, p2, p1}, Lcom/roblox/client/contacts/b;->y(Lm4/c;Landroid/database/Cursor;)V
+
+    goto :goto_2
+
+    .line 6
+    :pswitch_3
+    invoke-direct {p0, p2, p1}, Lcom/roblox/client/contacts/b;->x(Lm4/c;Landroid/database/Cursor;)V
+
+    :goto_2
+    return-void
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x5d8d3afc -> :sswitch_3
+        -0x4053a7f0 -> :sswitch_2
+        -0x23d6087c -> :sswitch_1
+        0x28c7a9f2 -> :sswitch_0
+    .end sparse-switch
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method private C()Ljava/util/ArrayList;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "Lcom/roblox/client/contacts/model/ContactRequestObject;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 2
+    iget-object v1, p0, Lcom/roblox/client/contacts/b;->b:Ljava/util/TreeMap;
+
+    invoke-virtual {v1}, Ljava/util/TreeMap;->keySet()Ljava/util/Set;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Long;
+
+    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v2
+
+    .line 3
+    iget-object v4, p0, Lcom/roblox/client/contacts/b;->b:Ljava/util/TreeMap;
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-virtual {v4, v2}, Ljava/util/TreeMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lm4/c;
+
+    invoke-virtual {v2}, Lm4/c;->h()Lcom/roblox/client/contacts/model/ContactRequestObject;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 4
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    invoke-static {}, Lcom/roblox/client/e;->G()I
+
+    move-result v3
+
+    if-ne v2, v3, :cond_0
+
+    :cond_1
+    return-object v0
+.end method
+
+.method private E(Ljava/util/ArrayList;Ll4/a;)V
+    .locals 17
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/ArrayList<",
+            "Lcom/roblox/client/contacts/model/ContactRequestObject;",
+            ">;",
+            "Ll4/a;",
+            ")V"
+        }
+    .end annotation
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p2
+
+    .line 1
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Getting contacts from server. Total="
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v3, v0, Lcom/roblox/client/contacts/b;->b:Ljava/util/TreeMap;
+
+    invoke-virtual {v3}, Ljava/util/TreeMap;->size()I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "rbx.contacts"
+
+    invoke-static {v3, v2}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    .line 3
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {v1, v2}, Ll4/a;->c(Ljava/util/ArrayList;)V
+
+    return-void
+
+    .line 4
+    :cond_0
+    new-instance v8, Lcom/roblox/client/contacts/b$b;
+
+    invoke-direct {v8, v0, v1}, Lcom/roblox/client/contacts/b$b;-><init>(Lcom/roblox/client/contacts/b;Ll4/a;)V
+
+    .line 5
+    invoke-static {}, Ll5/f;->b()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 6
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "countryCode="
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v10, "."
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v3, v4}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7
+    new-instance v4, Lc5/c;
+
+    move-object/from16 v5, p1
+
+    invoke-direct {v4, v5, v2}, Lc5/c;-><init>(Ljava/util/ArrayList;Ljava/lang/String;)V
+
+    .line 8
+    new-instance v2, Lb4/f;
+
+    invoke-direct {v2}, Lb4/f;-><init>()V
+
+    invoke-virtual {v2, v4}, Lb4/f;->s(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v13
+
+    .line 9
+    iget-object v4, v0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    .line 10
+    invoke-static {}, Lcom/roblox/client/k0;->x()Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v7, 0x0
+
+    .line 11
+    invoke-static {}, Lcom/roblox/client/k0;->R()Ljava/lang/String;
+
+    move-result-object v9
+
+    move-object v6, v13
+
+    .line 12
+    invoke-interface/range {v4 .. v9}, Lb5/f;->a(Ljava/lang/String;Ljava/lang/String;[Lb5/b$a;Lb5/l;Ljava/lang/String;)Lb5/d;
+
+    move-result-object v2
+
+    .line 13
+    iget-object v4, v0, Lcom/roblox/client/contacts/b;->d:La7/t;
+
+    invoke-interface {v4}, La7/t;->a()J
+
+    move-result-wide v4
+
+    iput-wide v4, v0, Lcom/roblox/client/contacts/b;->i:J
+
+    .line 14
+    invoke-interface {v2}, Lb5/e;->a()V
+
+    .line 15
+    invoke-static {v13}, La7/r;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 16
+    invoke-direct {v0, v2}, Lcom/roblox/client/contacts/b;->H(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    .line 17
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "Contacts changed. Updating... + "
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v3, v4}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 18
+    invoke-interface {v1, v2}, Ll4/a;->g(Ljava/lang/String;)V
+
+    .line 19
+    iget-object v11, v0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    .line 20
+    invoke-static {}, Lcom/roblox/client/k0;->y()Ljava/lang/String;
+
+    move-result-object v12
+
+    const/4 v14, 0x0
+
+    new-instance v15, Lcom/roblox/client/contacts/b$c;
+
+    invoke-direct {v15, v0, v1}, Lcom/roblox/client/contacts/b$c;-><init>(Lcom/roblox/client/contacts/b;Ll4/a;)V
+
+    .line 21
+    invoke-static {}, Lcom/roblox/client/k0;->R()Ljava/lang/String;
+
+    move-result-object v16
+
+    .line 22
+    invoke-interface/range {v11 .. v16}, Lb5/f;->a(Ljava/lang/String;Ljava/lang/String;[Lb5/b$a;Lb5/l;Ljava/lang/String;)Lb5/d;
+
+    move-result-object v1
+
+    .line 23
+    invoke-interface {v1}, Lb5/e;->a()V
+
+    :cond_1
+    return-void
+.end method
+
+.method private F(Ll4/a;)V
+    .locals 8
+
+    const-string v0, "rbx.contacts"
+
+    const-string v1, "Getting avatars."
+
+    .line 1
+    invoke-static {v0, v1}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v2, 0x1
+
+    .line 3
+    :goto_0
+    iget v3, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    if-gt v2, v3, :cond_2
+
+    .line 4
+    iget-object v3, p0, Lcom/roblox/client/contacts/b;->f:Ljava/util/ArrayList;
+
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lm4/d;
+
+    invoke-virtual {v3}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v7, v3, v5
+
+    if-gtz v7, :cond_0
+
+    goto :goto_1
+
+    .line 5
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v5
+
+    if-lez v5, :cond_1
+
+    const-string v5, ","
+
+    .line 6
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7
+    :cond_1
+    invoke-virtual {v1, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    :goto_1
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    .line 8
+    :cond_2
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    .line 9
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "No valid avatars to request. ("
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", "
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/roblox/client/contacts/b;->f:Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ")"
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, La7/k;->a(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 10
+    :cond_3
+    invoke-static {}, Ll7/i;->e()Ll7/f;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll7/f;->j()Lp7/l;
+
+    move-result-object v0
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 11
+    sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    const-string v3, "150x150"
+
+    const-string v4, "Png"
+
+    .line 12
+    invoke-interface {v0, v1, v3, v4, v2}, Lp7/l;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;)Ly9/b;
+
+    move-result-object v0
+
+    .line 13
+    invoke-interface {v0}, Ly9/b;->b()Lh9/f0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/f0;->i()Lh9/y;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/y;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 14
+    iget-object v1, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    const/4 v2, 0x0
+
+    new-instance v3, Lcom/roblox/client/contacts/b$f;
+
+    invoke-direct {v3, p0, p1}, Lcom/roblox/client/contacts/b$f;-><init>(Lcom/roblox/client/contacts/b;Ll4/a;)V
+
+    invoke-interface {v1, v0, v2, v3}, Lb5/f;->c(Ljava/lang/String;[Lb5/b$a;Lb5/l;)Lb5/c;
+
+    move-result-object p1
+
+    .line 15
+    invoke-virtual {p1}, Lb5/a;->a()V
+
+    return-void
+.end method
+
+.method private G(Landroid/database/Cursor;)Ljava/util/TreeMap;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/database/Cursor;",
+            ")",
+            "Ljava/util/TreeMap<",
+            "Ljava/lang/Long;",
+            "Lm4/c;",
+            ">;"
+        }
+    .end annotation
+
+    const-string v0, "rbx.contacts"
+
+    const-string v1, "Generating unique contacts."
+
+    .line 1
+    invoke-static {v0, v1}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    new-instance v0, Ljava/util/TreeMap;
+
+    invoke-direct {v0}, Ljava/util/TreeMap;-><init>()V
+
+    const/4 v1, 0x0
+
+    .line 3
+    :goto_0
+    invoke-interface {p1}, Landroid/database/Cursor;->moveToNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    const/4 v2, 0x0
+
+    .line 4
+    invoke-interface {p1, v2}, Landroid/database/Cursor;->getLong(I)J
+
+    move-result-wide v2
+
+    .line 5
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Ljava/util/TreeMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    .line 6
+    invoke-direct {p0, p1}, Lcom/roblox/client/contacts/b;->A(Landroid/database/Cursor;)Lm4/c;
+
+    move-result-object v1
+
+    .line 7
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2, v1}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    invoke-direct {p0, p1, v1}, Lcom/roblox/client/contacts/b;->B(Landroid/database/Cursor;Lm4/c;)V
+
+    goto :goto_0
+
+    :cond_1
+    return-object v0
+.end method
+
+.method private H(Ljava/lang/String;)Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/roblox/client/contacts/b;->g:Ljava/lang/String;
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    xor-int/lit8 p1, p1, 0x1
+
+    return p1
+.end method
+
+.method private I(Lorg/json/JSONArray;Ll4/a;Landroid/os/HandlerThread;)V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/roblox/client/contacts/b$e;
+
+    invoke-direct {v0, p0, p1, p3, p2}, Lcom/roblox/client/contacts/b$e;-><init>(Lcom/roblox/client/contacts/b;Lorg/json/JSONArray;Landroid/os/HandlerThread;Ll4/a;)V
+
+    .line 2
+    new-instance p1, Landroid/os/Handler;
+
+    invoke-virtual {p3}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 3
+    invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method private J(Ljava/lang/String;Ll4/a;)V
+    .locals 2
+
+    const-string v0, "Parse_Merge_Contacts"
+
+    .line 1
+    invoke-static {v0}, La7/s;->b(Ljava/lang/String;)Landroid/os/HandlerThread;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    .line 2
+    invoke-virtual {v0, v1}, Landroid/os/HandlerThread;->setPriority(I)V
+
+    .line 3
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->start()V
+
+    .line 4
+    new-instance v1, Lcom/roblox/client/contacts/b$d;
+
+    invoke-direct {v1, p0, p1, v0, p2}, Lcom/roblox/client/contacts/b$d;-><init>(Lcom/roblox/client/contacts/b;Ljava/lang/String;Landroid/os/HandlerThread;Ll4/a;)V
+
+    .line 5
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object p1
+
+    invoke-static {p1}, La7/s;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
+    move-result-object p1
+
+    .line 6
+    invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method private K(Ljava/lang/String;)Lorg/json/JSONArray;
+    .locals 2
+
+    const-string v0, "rbx.contacts"
+
+    const-string v1, "Parsing json."
+
+    .line 1
+    invoke-static {v0, v1}, La7/k;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 2
+    :try_start_0
+    new-instance v1, Lorg/json/JSONObject;
+
+    invoke-direct {v1, p1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+
+    const-string p1, "contacts"
+
+    invoke-virtual {v1, p1}, Lorg/json/JSONObject;->getJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object p1
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    const-string v1, "getRobloxContactsFromServer() error parsing response json"
+
+    .line 3
+    invoke-static {v0, v1}, La7/k;->c(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 4
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "JSONException thrown while parsing contacts from server. Exception message: "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Lorg/json/JSONException;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ld4/d;->e(Ljava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    :goto_0
+    return-object p1
+.end method
+
+.method private L(Ljava/lang/String;Ll4/a;)V
+    .locals 2
+
+    const-string v0, "Parse_Avatars_HeadShots"
+
+    .line 1
+    invoke-static {v0}, La7/s;->b(Ljava/lang/String;)Landroid/os/HandlerThread;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    .line 2
+    invoke-virtual {v0, v1}, Landroid/os/HandlerThread;->setPriority(I)V
+
+    .line 3
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->start()V
+
+    .line 4
+    new-instance v1, Lcom/roblox/client/contacts/b$g;
+
+    invoke-direct {v1, p0, p1, v0, p2}, Lcom/roblox/client/contacts/b$g;-><init>(Lcom/roblox/client/contacts/b;Ljava/lang/String;Landroid/os/HandlerThread;Ll4/a;)V
+
+    .line 5
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object p1
+
+    invoke-static {p1}, La7/s;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
+    move-result-object p1
+
+    .line 6
+    invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method private N(JLjava/lang/String;)V
+    .locals 6
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x1
+
+    .line 1
+    :goto_0
+    iget v2, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    if-gt v1, v2, :cond_1
+
+    .line 2
+    iget-object v2, p0, Lcom/roblox/client/contacts/b;->f:Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lm4/d;
+
+    .line 3
+    invoke-virtual {v2}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    cmp-long v5, p1, v3
+
+    if-nez v5, :cond_0
+
+    .line 4
+    invoke-virtual {v2, p3}, Lm4/a;->d(Ljava/lang/String;)V
+
+    .line 5
+    iget v1, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    :cond_0
+    add-int/2addr v1, v0
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method static synthetic b(Lcom/roblox/client/contacts/b;)Ljava/util/TreeMap;
+    .locals 0
+
+    iget-object p0, p0, Lcom/roblox/client/contacts/b;->b:Ljava/util/TreeMap;
+
+    return-object p0
+.end method
+
+.method static synthetic c(Lcom/roblox/client/contacts/b;Ljava/util/TreeMap;)Ljava/util/TreeMap;
+    .locals 0
+
+    iput-object p1, p0, Lcom/roblox/client/contacts/b;->b:Ljava/util/TreeMap;
+
+    return-object p1
+.end method
+
+.method static synthetic d(Lcom/roblox/client/contacts/b;Landroid/database/Cursor;)Ljava/util/TreeMap;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/roblox/client/contacts/b;->G(Landroid/database/Cursor;)Ljava/util/TreeMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic e(Lcom/roblox/client/contacts/b;Ljava/lang/String;)Lorg/json/JSONArray;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/roblox/client/contacts/b;->K(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic f(Lcom/roblox/client/contacts/b;Lorg/json/JSONArray;Ll4/a;Landroid/os/HandlerThread;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2, p3}, Lcom/roblox/client/contacts/b;->I(Lorg/json/JSONArray;Ll4/a;Landroid/os/HandlerThread;)V
+
+    return-void
+.end method
+
+.method static synthetic g(Lcom/roblox/client/contacts/b;)I
+    .locals 0
+
+    iget p0, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    return p0
+.end method
+
+.method static synthetic h(Lcom/roblox/client/contacts/b;I)I
+    .locals 0
+
+    iput p1, p0, Lcom/roblox/client/contacts/b;->e:I
+
+    return p1
+.end method
+
+.method static synthetic i(Lcom/roblox/client/contacts/b;)Ljava/util/ArrayList;
+    .locals 0
+
+    iget-object p0, p0, Lcom/roblox/client/contacts/b;->f:Ljava/util/ArrayList;
+
+    return-object p0
+.end method
+
+.method static synthetic j(Lcom/roblox/client/contacts/b;Ljava/util/ArrayList;)Ljava/util/ArrayList;
+    .locals 0
+
+    iput-object p1, p0, Lcom/roblox/client/contacts/b;->f:Ljava/util/ArrayList;
+
+    return-object p1
+.end method
+
+.method static synthetic k(Lcom/roblox/client/contacts/b;Ll4/a;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/roblox/client/contacts/b;->F(Ll4/a;)V
+
+    return-void
+.end method
+
+.method static synthetic l(Lcom/roblox/client/contacts/b;Ljava/lang/String;Ll4/a;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/roblox/client/contacts/b;->L(Ljava/lang/String;Ll4/a;)V
+
+    return-void
+.end method
+
+.method static synthetic m(Lcom/roblox/client/contacts/b;JLjava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2, p3}, Lcom/roblox/client/contacts/b;->N(JLjava/lang/String;)V
+
+    return-void
+.end method
+
+.method static synthetic n(Lcom/roblox/client/contacts/b;)Ljava/util/ArrayList;
+    .locals 0
+
+    invoke-direct {p0}, Lcom/roblox/client/contacts/b;->C()Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic o(Lcom/roblox/client/contacts/b;)La7/t;
+    .locals 0
+
+    iget-object p0, p0, Lcom/roblox/client/contacts/b;->d:La7/t;
+
+    return-object p0
+.end method
+
+.method static synthetic p(Lcom/roblox/client/contacts/b;)J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/roblox/client/contacts/b;->h:J
+
+    return-wide v0
+.end method
+
+.method static synthetic q(Lcom/roblox/client/contacts/b;Ljava/util/ArrayList;Ll4/a;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/roblox/client/contacts/b;->E(Ljava/util/ArrayList;Ll4/a;)V
+
+    return-void
+.end method
+
+.method static synthetic r(Lcom/roblox/client/contacts/b;)Landroid/os/Handler;
+    .locals 0
+
+    iget-object p0, p0, Lcom/roblox/client/contacts/b;->a:Landroid/os/Handler;
+
+    return-object p0
+.end method
+
+.method static synthetic s(Lcom/roblox/client/contacts/b;)J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/roblox/client/contacts/b;->i:J
+
+    return-wide v0
+.end method
+
+.method static synthetic t(Lcom/roblox/client/contacts/b;)J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/roblox/client/contacts/b;->j:J
+
+    return-wide v0
+.end method
+
+.method static synthetic u(Lcom/roblox/client/contacts/b;J)J
+    .locals 0
+
+    iput-wide p1, p0, Lcom/roblox/client/contacts/b;->j:J
+
+    return-wide p1
+.end method
+
+.method static synthetic v(Lcom/roblox/client/contacts/b;Ljava/lang/String;Ll4/a;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/roblox/client/contacts/b;->J(Ljava/lang/String;Ll4/a;)V
+
+    return-void
+.end method
+
+.method private w(Lm4/c;Landroid/database/Cursor;)V
+    .locals 1
+
+    const-string v0, "data10"
+
+    .line 1
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 2
+    invoke-virtual {p1, p2}, Lm4/c;->i(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private x(Lm4/c;Landroid/database/Cursor;)V
+    .locals 2
+
+    const-string v0, "data1"
+
+    .line 1
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "data2"
+
+    .line 2
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getInt(I)I
+
+    const-string p2, "home"
+
+    .line 3
+    invoke-virtual {p1, v0, p2}, Lm4/c;->e(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private y(Lm4/c;Landroid/database/Cursor;)V
+    .locals 3
+
+    const-string v0, "data2"
+
+    .line 1
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "data3"
+
+    .line 2
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "data5"
+
+    .line 3
+    invoke-interface {p2, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v2
+
+    invoke-interface {p2, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 4
+    invoke-virtual {p1, v0}, Lm4/c;->j(Ljava/lang/String;)V
+
+    .line 5
+    invoke-virtual {p1, v1}, Lm4/c;->k(Ljava/lang/String;)V
+
+    .line 6
+    invoke-virtual {p1, p2}, Lm4/c;->l(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private z(Lm4/c;Landroid/database/Cursor;)V
+    .locals 2
+
+    const-string v0, "data1"
+
+    .line 1
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-interface {p2, v0}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "data2"
+
+    .line 2
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-interface {p2, v1}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result p2
+
+    .line 3
+    invoke-static {p2}, Lcom/roblox/client/contacts/a;->a(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, v0, p2}, Lm4/c;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method D(Landroid/database/Cursor;Ll4/a;)V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 1
+    iput-wide v0, p0, Lcom/roblox/client/contacts/b;->h:J
+
+    .line 2
+    iput-wide v0, p0, Lcom/roblox/client/contacts/b;->i:J
+
+    .line 3
+    iput-wide v0, p0, Lcom/roblox/client/contacts/b;->j:J
+
+    .line 4
+    iget-object v0, p0, Lcom/roblox/client/contacts/b;->d:La7/t;
+
+    invoke-interface {v0}, La7/t;->a()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lcom/roblox/client/contacts/b;->h:J
+
+    const-string v0, "Unique_Contacts_Thread"
+
+    .line 5
+    invoke-static {v0}, La7/s;->b(Ljava/lang/String;)Landroid/os/HandlerThread;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    .line 6
+    invoke-virtual {v0, v1}, Landroid/os/HandlerThread;->setPriority(I)V
+
+    .line 7
+    new-instance v1, Lcom/roblox/client/contacts/b$a;
+
+    invoke-direct {v1, p0, p1, v0, p2}, Lcom/roblox/client/contacts/b$a;-><init>(Lcom/roblox/client/contacts/b;Landroid/database/Cursor;Landroid/os/HandlerThread;Ll4/a;)V
+
+    .line 8
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->start()V
+
+    .line 9
+    invoke-virtual {v0}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+
+    move-result-object p1
+
+    invoke-static {p1}, La7/s;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
+    move-result-object p1
+
+    .line 10
+    invoke-virtual {p1, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+.end method
+
+.method M(Lm4/d;Lb5/l;)V
+    .locals 5
+
+    .line 1
+    invoke-static {}, Ll7/i;->e()Ll7/f;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll7/f;->c()Lp7/g;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v1
+
+    invoke-interface {v0, v1, v2}, Lp7/g;->c(J)Ly9/b;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ly9/b;->b()Lh9/f0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/f0;->i()Lh9/y;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/y;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2
+    iget-object v1, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    new-instance v2, Lc5/e;
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    invoke-direct {v2, v3, v4}, Lc5/e;-><init>(J)V
+
+    const/4 p1, 0x0
+
+    invoke-interface {v1, v0, v2, p1, p2}, Lb5/f;->b(Ljava/lang/String;Lc5/f;[Lb5/b$a;Lb5/l;)Lb5/d;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lb5/a;->a()V
+
+    return-void
+.end method
+
+.method O(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/roblox/client/contacts/b;->g:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method P(Lm4/d;Lb5/l;)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    invoke-static {}, Lcom/roblox/client/k0;->Y()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Lc5/i;
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    invoke-virtual {p1}, Lm4/a;->a()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v2, v3, v4, p1}, Lc5/i;-><init>(JLjava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    invoke-interface {v0, v1, v2, p1, p2}, Lb5/f;->b(Ljava/lang/String;Lc5/f;[Lb5/b$a;Lb5/l;)Lb5/d;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lb5/a;->a()V
+
+    return-void
+.end method
+
+.method Q(Lm4/d;Lb5/l;)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    invoke-static {}, Lcom/roblox/client/k0;->Z()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Lc5/j;
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    invoke-virtual {p1}, Lm4/a;->a()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v2, v3, v4, p1}, Lc5/j;-><init>(JLjava/lang/String;)V
+
+    const/4 p1, 0x0
+
+    invoke-interface {v0, v1, v2, p1, p2}, Lb5/f;->b(Ljava/lang/String;Lc5/f;[Lb5/b$a;Lb5/l;)Lb5/d;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lb5/a;->a()V
+
+    return-void
+.end method
+
+.method a(Lm4/d;Lb5/l;)V
+    .locals 5
+
+    .line 1
+    invoke-static {}, Ll7/i;->e()Ll7/f;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ll7/f;->c()Lp7/g;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v1
+
+    invoke-interface {v0, v1, v2}, Lp7/g;->b(J)Ly9/b;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ly9/b;->b()Lh9/f0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/f0;->i()Lh9/y;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lh9/y;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2
+    iget-object v1, p0, Lcom/roblox/client/contacts/b;->c:Lb5/f;
+
+    new-instance v2, Lc5/d;
+
+    invoke-virtual {p1}, Lm4/d;->g()J
+
+    move-result-wide v3
+
+    invoke-direct {v2, v3, v4}, Lc5/d;-><init>(J)V
+
+    const/4 p1, 0x0
+
+    invoke-interface {v1, v0, v2, p1, p2}, Lb5/f;->b(Ljava/lang/String;Lc5/f;[Lb5/b$a;Lb5/l;)Lb5/d;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lb5/a;->a()V
+
+    return-void
+.end method

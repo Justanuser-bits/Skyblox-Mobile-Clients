@@ -1,0 +1,97 @@
+.class Ls6/a$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ly2/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ls6/a;->f(Ln4/c;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ly2/d<",
+        "Ljava/lang/Void;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ls6/a;
+
+
+# direct methods
+.method constructor <init>(Ls6/a;)V
+    .locals 0
+
+    iput-object p1, p0, Ls6/a$c;->a:Ls6/a;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ly2/h;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ly2/h<",
+            "Ljava/lang/Void;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p1}, Ly2/h;->o()Z
+
+    move-result v0
+
+    const-string v1, "SmartLockManager"
+
+    if-eqz v0, :cond_0
+
+    const-string p1, "Credential deleted."
+
+    .line 2
+    invoke-static {v1, p1}, La7/k;->a(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_0
+
+    .line 3
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "Credential not deleted: "
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ly2/h;->j()Ljava/lang/Exception;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v1, p1}, La7/k;->a(Ljava/lang/String;Ljava/lang/String;)I
+
+    :goto_0
+    return-void
+.end method

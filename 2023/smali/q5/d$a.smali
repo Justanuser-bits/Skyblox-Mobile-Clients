@@ -1,0 +1,55 @@
+.class Lq5/d$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lq5/d;->b(Lq5/d$e;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic f:Lq5/d$e;
+
+.field final synthetic g:Lq5/d;
+
+
+# direct methods
+.method constructor <init>(Lq5/d;Lq5/d$e;)V
+    .locals 0
+
+    iput-object p1, p0, Lq5/d$a;->g:Lq5/d;
+
+    iput-object p2, p0, Lq5/d$a;->f:Lq5/d$e;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lq5/d$a;->g:Lq5/d;
+
+    invoke-static {v0}, Lq5/d;->a(Lq5/d;)Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lq5/d$a;->f:Lq5/d$e;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method

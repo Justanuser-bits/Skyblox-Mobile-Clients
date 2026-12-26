@@ -1,0 +1,60 @@
+.class Li0/c0$k;
+.super Li0/c0$j;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Li0/c0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "k"
+.end annotation
+
+
+# static fields
+.field static final r:Li0/c0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets;
+
+    invoke-static {v0}, Li0/c0;->t(Landroid/view/WindowInsets;)Li0/c0;
+
+    move-result-object v0
+
+    sput-object v0, Li0/c0$k;->r:Li0/c0;
+
+    return-void
+.end method
+
+.method constructor <init>(Li0/c0;Landroid/view/WindowInsets;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Li0/c0$j;-><init>(Li0/c0;Landroid/view/WindowInsets;)V
+
+    return-void
+.end method
+
+.method constructor <init>(Li0/c0;Li0/c0$k;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1, p2}, Li0/c0$j;-><init>(Li0/c0;Li0/c0$j;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method final d(Landroid/view/View;)V
+    .locals 0
+
+    return-void
+.end method
