@@ -5049,6 +5049,12 @@
 
     move-result-object v1
 
+    if-nez v1, :cond_3
+
+    const-string v1, ""
+
+    :cond_3
+
     invoke-static {v0, v1}, Lcom/roblox/client/RobloxSettings;->nativeSetCookiesForDomain(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 736
