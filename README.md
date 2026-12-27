@@ -10,9 +10,9 @@ Official Skyblox Android/iOS clients
 ● 2018
 ● 2019
 ◐ 2020
-○ 2021 
-○ 2022
-○ 2023
+◐ 2021 
+◐ 2022
+◐ 2023
 
 (Legend: *● = Working*, *◐ = Half Working*, *○ = Not Started*)
 
