@@ -1,6 +1,6 @@
 # Skyblox Mobile Clients
 
-Archive of decompiled older Roblox Android apps, modified to connect to Skyblox instead of the official servers.
+Official Skyblox Android/iOS clients
 
 ## Android Versions
 ◐ 2014
